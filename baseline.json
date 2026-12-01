@@ -1,37 +1,37 @@
 {
  "state": {
-  "ts": 1796107822,
-  "iso": "2026-12-01T14:50:22",
-  "block": 136761148,
+  "ts": 1796109733,
+  "iso": "2026-12-01T15:22:13",
+  "block": 136765390,
   "token": {
-   "totalSupply": 2100000000.0,
    "owner": "0x0000000000…",
+   "totalSupply": 2100000000.0,
    "balVault": 1888630000.0,
    "balDead": 0.0,
    "balInitRec": 2e-17,
    "buyTaxBps": null,
-   "dailyBasePrice": null,
    "baseSellTaxBps": null,
    "twapPrice": null,
+   "dailyBasePrice": null,
    "buyEnabled": null,
    "waitingFeeTmsr": null
   },
   "light": {
-   "balTmsr": 179325.85245918008,
-   "purchaseUnit": null,
-   "balUsdt": 9511.242390794194,
    "salePrice": null,
-   "totalOrders": null,
-   "salePaused": null,
+   "balTmsr": 180430.6899871525,
+   "purchaseUnit": null,
+   "balUsdt": 9302.066013780885,
    "burnBps": null,
-   "treasuryPaused": null
+   "totalOrders": null,
+   "treasuryPaused": null,
+   "salePaused": null
   },
   "turbo": {
    "balTmsr": 10000.0,
    "lockBps": null,
-   "lockDuration": null,
    "availableTmsr": null,
-   "totalReservedTmsr": null
+   "totalReservedTmsr": null,
+   "lockDuration": null
   },
   "vault": {
    "balTmsr": 1888630000.0
@@ -40,24 +40,24 @@
    "balTmsr": 16204.506054
   },
   "pair": {
-   "reserveUsdt": 97209.17221511496,
-   "reserveTmsr": 515836.7347274542,
-   "dexPrice": 0.188449,
+   "reserveUsdt": 97418.34859212826,
+   "reserveTmsr": 514731.8971994818,
+   "dexPrice": 0.18926,
    "lpTotal": 223711.74416313967,
    "lpInitRec": 223609.69381616925,
    "lpLockedPct": 99.95
   },
   "metrics": {
-   "dexPrice": 0.188449,
+   "dexPrice": 0.18926,
    "lpLockedPct": 99.95,
    "vaultSharePct": 89.93,
    "health": 28
   }
  },
  "all": {
-  "ts": 1796107822,
-  "iso": "2026-12-01 14:50:22",
-  "block": 136761146,
+  "ts": 1796109733,
+  "iso": "2026-12-01 15:22:13",
+  "block": 136765389,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
     "name": "token合约",
@@ -70,8 +70,8 @@
    "0x651f0EF421EfDe887dF55f05b2C243008CdF5B49": {
     "name": "light合约",
     "address": "0x651f0EF421EfDe887dF55f05b2C243008CdF5B49",
-    "tmsr": 179325.85245918005,
-    "usdt": 9511.242390794194,
+    "tmsr": 180430.68998715247,
+    "usdt": 9302.066013780885,
     "lp": 42.97838359401156,
     "bnb": 0.0
    },
@@ -174,8 +174,8 @@
    "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371": {
     "name": "DEX pair",
     "address": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
-    "tmsr": 515836.7347274542,
-    "usdt": 97209.17221511494,
+    "tmsr": 514731.8971994818,
+    "usdt": 97418.34859212826,
     "lp": 0.0,
     "bnb": 0.0
    },
@@ -185,13 +185,13 @@
     "tmsr": 0.0,
     "usdt": 313620.54195600504,
     "lp": 0.0,
-    "bnb": 18148565.505248062
+    "bnb": 18148566.979643468
    }
   },
   "pool": {
-   "usdt": 97209.17221511496,
-   "tmsr": 515836.7347274542,
-   "price": 0.188449,
+   "usdt": 97418.34859212826,
+   "tmsr": 514731.8971994818,
+   "price": 0.18926,
    "lpTotal": 223711.74416313964
   },
   "excluded": {
@@ -214,10 +214,47 @@
   },
   "logs": {
    "ok": true,
-   "count": 0,
-   "sample": [],
+   "count": 6,
+   "sample": [
+    {
+     "block": "0x826df0f",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    },
+    {
+     "block": "0x826df1f",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    },
+    {
+     "block": "0x826df2e",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    },
+    {
+     "block": "0x826df3a",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    },
+    {
+     "block": "0x826df5f",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    },
+    {
+     "block": "0x826df6f",
+     "from": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
+     "to": "0x651f0ef421efde887df55f05b2c243008cdf5b49",
+     "data": "0x000000000000000000"
+    }
+   ],
    "error": "HTTP Error 429: Too Many Requests"
   }
  },
- "ts": 1796107927
+ "ts": 1796109796
 }
