@@ -1,17 +1,17 @@
 {
  "state": {
-  "ts": 1796539285,
-  "iso": "2026-12-06T14:41:25",
+  "ts": 1796541122,
+  "iso": "2026-12-06T15:12:02",
   "block": null,
   "token": {
-   "totalSupply": null,
-   "buyTaxBps": null,
-   "waitingFeeTmsr": null,
-   "buyEnabled": null,
-   "dailyBasePrice": null,
    "baseSellTaxBps": null,
    "owner": null,
+   "waitingFeeTmsr": null,
+   "totalSupply": null,
+   "dailyBasePrice": null,
    "twapPrice": null,
+   "buyEnabled": null,
+   "buyTaxBps": null,
    "balVault": null,
    "balDead": null,
    "balInitRec": null
@@ -47,8 +47,8 @@
   }
  },
  "all": {
-  "ts": 1796539285,
-  "iso": "2026-12-06 14:41:25",
+  "ts": 1796541122,
+  "iso": "2026-12-06 15:12:02",
   "block": null,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
@@ -208,5 +208,5 @@
    "error": "<urlopen error [Errno 54] Connection reset by peer>"
   }
  },
- "ts": 1796539317
+ "ts": 1796541139
 }
