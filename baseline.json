@@ -1,37 +1,37 @@
 {
  "state": {
-  "ts": 1796719519,
-  "iso": "2026-12-08T16:45:19",
-  "block": 138117045,
+  "ts": 1796721441,
+  "iso": "2026-12-08T17:17:21",
+  "block": 138121316,
   "token": {
-   "owner": "0x0000000000…",
    "totalSupply": 2100000000.0,
+   "owner": "0x0000000000…",
    "balVault": 1888630000.0,
    "balDead": 0.0,
    "balInitRec": 2e-17,
-   "waitingFeeTmsr": null,
-   "buyTaxBps": null,
-   "dailyBasePrice": null,
+   "twapPrice": null,
    "baseSellTaxBps": null,
    "buyEnabled": null,
-   "twapPrice": null
+   "dailyBasePrice": null,
+   "buyTaxBps": null,
+   "waitingFeeTmsr": null
   },
   "light": {
    "balTmsr": 203294.05777934272,
+   "purchaseUnit": null,
    "balUsdt": 4816.049359479628,
    "salePrice": null,
-   "purchaseUnit": null,
    "burnBps": null,
    "totalOrders": null,
-   "salePaused": null,
-   "treasuryPaused": null
+   "treasuryPaused": null,
+   "salePaused": null
   },
   "turbo": {
    "balTmsr": 10000.0,
-   "lockDuration": null,
    "totalReservedTmsr": null,
-   "lockBps": null,
-   "availableTmsr": null
+   "lockDuration": null,
+   "availableTmsr": null,
+   "lockBps": null
   },
   "vault": {
    "balTmsr": 1888630000.0
@@ -40,29 +40,29 @@
    "balTmsr": 16204.506054
   },
   "pair": {
-   "reserveUsdt": 100913.75656196996,
-   "reserveTmsr": 496971.5493632744,
-   "dexPrice": 0.203057,
+   "reserveUsdt": 100811.27379610803,
+   "reserveTmsr": 497478.02738568897,
+   "dexPrice": 0.202645,
    "lpTotal": 223711.74416313967,
    "lpInitRec": 223609.69381616925,
    "lpLockedPct": 99.95
   },
   "metrics": {
-   "dexPrice": 0.203057,
+   "dexPrice": 0.202645,
    "lpLockedPct": 99.95,
    "vaultSharePct": 89.93,
    "health": 28
   }
  },
  "all": {
-  "ts": 1796719519,
-  "iso": "2026-12-08 16:45:19",
-  "block": 138117047,
+  "ts": 1796721441,
+  "iso": "2026-12-08 17:17:21",
+  "block": 138121318,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
     "name": "token合约",
     "address": "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F",
-    "tmsr": 169.92259745255,
+    "tmsr": 17.71344341905,
     "usdt": 0.0,
     "lp": 0.0,
     "bnb": 0.0
@@ -119,7 +119,7 @@
     "name": "marketingWallet",
     "address": "0x7d037e47b9fa8216203ec16ddb1dc7cf7d206638",
     "tmsr": 0.0,
-    "usdt": 732.9445702315609,
+    "usdt": 767.3506183994431,
     "lp": 0.0,
     "bnb": 0.0
    },
@@ -174,8 +174,8 @@
    "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371": {
     "name": "DEX pair",
     "address": "0xb8a80acfb85d7e162d5b96f59ff2177f6d131371",
-    "tmsr": 496971.5493632745,
-    "usdt": 100913.75656196995,
+    "tmsr": 497478.02738568897,
+    "usdt": 100811.27379610803,
     "lp": 0.0,
     "bnb": 0.0
    },
@@ -185,13 +185,13 @@
     "tmsr": 0.0,
     "usdt": 315262.417505832,
     "lp": 0.0,
-    "bnb": 18149242.695769425
+    "bnb": 18149243.764570553
    }
   },
   "pool": {
-   "usdt": 100913.75656196996,
-   "tmsr": 496971.5493632744,
-   "price": 0.203057,
+   "usdt": 100811.27379610803,
+   "tmsr": 497478.02738568897,
+   "price": 0.202645,
    "lpTotal": 223711.74416313964
   },
   "excluded": {
@@ -219,5 +219,5 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  },
- "ts": 1796719634
+ "ts": 1796721543
 }
