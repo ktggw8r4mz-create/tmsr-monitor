@@ -1,20 +1,20 @@
 {
  "state": {
-  "ts": 1796854958,
-  "iso": "2026-12-10T06:22:38",
-  "block": 138417804,
+  "ts": 1796856808,
+  "iso": "2026-12-10T06:53:28",
+  "block": 138421915,
   "token": {
-   "owner": "0x0000000000…",
    "totalSupply": 2100000000.0,
+   "owner": "0x0000000000…",
    "balVault": 1888630000.0,
    "balDead": 0.0,
    "balInitRec": 2e-17,
-   "twapPrice": null,
    "dailyBasePrice": null,
-   "baseSellTaxBps": null,
-   "waitingFeeTmsr": null,
    "buyEnabled": null,
-   "buyTaxBps": null
+   "baseSellTaxBps": null,
+   "buyTaxBps": null,
+   "waitingFeeTmsr": null,
+   "twapPrice": null
   },
   "light": {
    "balTmsr": 205653.81956374567,
@@ -55,9 +55,9 @@
   }
  },
  "all": {
-  "ts": 1796854958,
-  "iso": "2026-12-10 06:22:38",
-  "block": 138417804,
+  "ts": 1796856808,
+  "iso": "2026-12-10 06:53:28",
+  "block": 138421915,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
     "name": "token合约",
@@ -185,7 +185,7 @@
     "tmsr": 0.0,
     "usdt": 315262.4207439427,
     "lp": 0.0,
-    "bnb": 18149332.785827003
+    "bnb": 18149333.43341704
    }
   },
   "pool": {
@@ -219,5 +219,5 @@
    "error": "HTTP Error 429: Too Many Requests"
   }
  },
- "ts": 1796855003
+ "ts": 1796856854
 }
