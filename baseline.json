@@ -1,30 +1,30 @@
 {
  "state": {
-  "ts": 1797560237,
-  "iso": "2026-12-18T10:17:17",
-  "block": 139983730,
+  "ts": 1797562125,
+  "iso": "2026-12-18T10:48:45",
+  "block": 139987924,
   "token": {
    "totalSupply": 2100000000.0,
-   "owner": "0x0000000000…",
    "balVault": 1888630000.0,
    "balDead": 0.0,
    "balInitRec": 2e-17,
+   "dailyBasePrice": null,
+   "waitingFeeTmsr": null,
+   "owner": "0x0000000000…",
    "baseSellTaxBps": null,
    "buyTaxBps": null,
-   "waitingFeeTmsr": null,
-   "dailyBasePrice": null,
    "buyEnabled": null,
    "twapPrice": null
   },
   "light": {
-   "balTmsr": 207050.65730450492,
-   "balUsdt": 4047.2940207995352,
    "salePrice": null,
-   "purchaseUnit": null,
-   "totalOrders": null,
+   "balTmsr": 207050.65730450492,
    "salePaused": null,
+   "balUsdt": 4047.2940207995352,
+   "treasuryPaused": null,
    "burnBps": null,
-   "treasuryPaused": null
+   "totalOrders": null,
+   "purchaseUnit": null
   },
   "turbo": {
    "balTmsr": 10000.0,
@@ -55,9 +55,9 @@
   }
  },
  "all": {
-  "ts": 1797560237,
-  "iso": "2026-12-18 10:17:17",
-  "block": 139983732,
+  "ts": 1797562125,
+  "iso": "2026-12-18 10:48:45",
+  "block": 139987925,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
     "name": "token合约",
@@ -183,9 +183,9 @@
     "name": "死地址",
     "address": "0x000000000000000000000000000000000000dEaD",
     "tmsr": 0.0,
-    "usdt": 315540.20193968265,
+    "usdt": 315540.2178871698,
     "lp": 0.0,
-    "bnb": 18149865.307301763
+    "bnb": 18149866.59176808
    }
   },
   "pool": {
@@ -213,11 +213,11 @@
    "死地址": null
   },
   "logs": {
-   "ok": true,
+   "ok": false,
    "count": 0,
    "sample": [],
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "The read operation timed out"
   }
  },
- "ts": 1797560319
+ "ts": 1797562286
 }
