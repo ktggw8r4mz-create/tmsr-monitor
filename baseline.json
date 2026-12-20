@@ -1,37 +1,37 @@
 {
  "state": {
-  "ts": 1797724834,
-  "iso": "2026-12-20T08:00:34",
-  "block": 140349334,
+  "ts": 1797726832,
+  "iso": "2026-12-20T08:33:52",
+  "block": 140353773,
   "token": {
    "owner": "0x0000000000…",
-   "totalSupply": 2100000000.0,
    "balVault": 1888630000.0,
-   "balDead": 0.0,
+   "totalSupply": 2100000000.0,
    "balInitRec": 2e-17,
-   "buyEnabled": null,
-   "dailyBasePrice": null,
-   "waitingFeeTmsr": null,
-   "buyTaxBps": null,
+   "balDead": 0.0,
    "twapPrice": null,
-   "baseSellTaxBps": null
+   "waitingFeeTmsr": null,
+   "baseSellTaxBps": null,
+   "buyEnabled": null,
+   "buyTaxBps": null,
+   "dailyBasePrice": null
   },
   "light": {
-   "purchaseUnit": null,
    "balTmsr": 207050.65730450492,
-   "salePrice": null,
+   "purchaseUnit": null,
    "balUsdt": 4047.2940207995352,
-   "salePaused": null,
-   "totalOrders": null,
+   "salePrice": null,
    "treasuryPaused": null,
-   "burnBps": null
+   "totalOrders": null,
+   "burnBps": null,
+   "salePaused": null
   },
   "turbo": {
-   "availableTmsr": null,
-   "totalReservedTmsr": null,
    "balTmsr": 10000.0,
    "lockDuration": null,
-   "lockBps": null
+   "lockBps": null,
+   "totalReservedTmsr": null,
+   "availableTmsr": null
   },
   "vault": {
    "balTmsr": 1888630000.0
@@ -55,9 +55,9 @@
   }
  },
  "all": {
-  "ts": 1797724834,
-  "iso": "2026-12-20 08:00:34",
-  "block": 140349334,
+  "ts": 1797726832,
+  "iso": "2026-12-20 08:33:52",
+  "block": 140353773,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
     "name": "token合约",
@@ -185,7 +185,7 @@
     "tmsr": 0.0,
     "usdt": 315550.2179396342,
     "lp": 0.0,
-    "bnb": 18149968.629280083
+    "bnb": 18149969.651245464
    }
   },
   "pool": {
@@ -213,11 +213,11 @@
    "死地址": null
   },
   "logs": {
-   "ok": true,
+   "ok": false,
    "count": 0,
    "sample": [],
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "<urlopen error _ssl.c:1112: The handshake operation timed out>"
   }
  },
- "ts": 1797725027
+ "ts": 1797727034
 }
