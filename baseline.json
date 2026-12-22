@@ -1,27 +1,27 @@
 {
  "state": {
-  "ts": 1797962524,
-  "iso": "2026-12-23T02:02:04",
+  "ts": 1797964353,
+  "iso": "2026-12-23T02:32:33",
   "block": null,
   "token": {
-   "dailyBasePrice": null,
-   "totalSupply": null,
-   "baseSellTaxBps": null,
-   "twapPrice": null,
-   "owner": null,
    "buyTaxBps": null,
+   "totalSupply": null,
+   "owner": null,
+   "baseSellTaxBps": null,
    "waitingFeeTmsr": null,
    "buyEnabled": null,
+   "twapPrice": null,
+   "dailyBasePrice": null,
    "balVault": null,
-   "balDead": null,
-   "balInitRec": null
+   "balInitRec": null,
+   "balDead": null
   },
   "light": {
    "salePrice": null,
-   "burnBps": null,
-   "purchaseUnit": null,
    "salePaused": null,
+   "purchaseUnit": null,
    "totalOrders": null,
+   "burnBps": null,
    "treasuryPaused": null,
    "balTmsr": null,
    "balUsdt": null
@@ -40,15 +40,15 @@
    "balTmsr": null
   },
   "pair": {
-   "error": "<urlopen error Remote end closed connection without response>"
+   "error": "<urlopen error [Errno 54] Connection reset by peer>"
   },
   "metrics": {
    "health": null
   }
  },
  "all": {
-  "ts": 1797962524,
-  "iso": "2026-12-23 02:02:04",
+  "ts": 1797964353,
+  "iso": "2026-12-23 02:32:33",
   "block": null,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
@@ -208,5 +208,5 @@
    "error": "<urlopen error [Errno 54] Connection reset by peer>"
   }
  },
- "ts": 1797962548
+ "ts": 1797964376
 }
