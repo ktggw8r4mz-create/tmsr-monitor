@@ -1,25 +1,25 @@
 {
  "state": {
-  "ts": 1797941719,
-  "iso": "2026-12-22T20:15:19",
+  "ts": 1797943545,
+  "iso": "2026-12-22T20:45:45",
   "block": null,
   "token": {
-   "baseSellTaxBps": null,
-   "buyTaxBps": null,
-   "dailyBasePrice": null,
-   "owner": null,
+   "twapPrice": null,
    "buyEnabled": null,
    "totalSupply": null,
+   "baseSellTaxBps": null,
    "waitingFeeTmsr": null,
-   "twapPrice": null,
-   "balVault": null,
+   "owner": null,
+   "dailyBasePrice": null,
+   "buyTaxBps": null,
    "balDead": null,
+   "balVault": null,
    "balInitRec": null
   },
   "light": {
    "salePrice": null,
-   "totalOrders": null,
    "burnBps": null,
+   "totalOrders": null,
    "purchaseUnit": null,
    "salePaused": null,
    "treasuryPaused": null,
@@ -27,11 +27,11 @@
    "balUsdt": null
   },
   "turbo": {
-   "lockDuration": null,
    "lockBps": null,
+   "availableTmsr": null,
+   "lockDuration": null,
    "totalReservedTmsr": null,
-   "balTmsr": null,
-   "availableTmsr": null
+   "balTmsr": null
   },
   "vault": {
    "balTmsr": null
@@ -47,8 +47,8 @@
   }
  },
  "all": {
-  "ts": 1797941719,
-  "iso": "2026-12-22 20:15:19",
+  "ts": 1797943545,
+  "iso": "2026-12-22 20:45:45",
   "block": null,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
@@ -208,5 +208,5 @@
    "error": "<urlopen error [Errno 54] Connection reset by peer>"
   }
  },
- "ts": 1797941742
+ "ts": 1797943568
 }
