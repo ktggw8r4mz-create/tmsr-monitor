@@ -1,6 +1,6 @@
 {
- "ts": 1798191396,
- "iso": "2026-12-25 17:36:36",
+ "ts": 1798193230,
+ "iso": "2026-12-25 18:07:10",
  "block": null,
  "addresses": {
   "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
@@ -133,7 +133,7 @@
   }
  },
  "pool": {
-  "error": "<urlopen error Remote end closed connection without response>"
+  "error": "<urlopen error [Errno 54] Connection reset by peer>"
  },
  "excluded": {
   "token合约": null,
