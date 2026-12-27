@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-27 16:36:05",
- "overall": 47,
- "level": "中",
+ "generated_at": "2026-12-27 17:11:25",
+ "overall": 25,
+ "level": "低",
  "alerts": [
   {
    "id": "P1",
    "name": "开放销售 → 库存被套利抽干",
-   "score": 95,
+   "score": 25,
    "horizon": "若 openSale 触发后 1-6h",
    "trigger": "salePaused=false 且开放销售",
-   "desc": "官网售价 0.05 vs 市价 0.22152，倒挂 -77.4%；一旦放行，套利循环将抽干光能 226001.83188629136 枚 TMSR 库存并砸穿池价。"
+   "desc": "官网售价 0.05 vs 市价 None，倒挂 —%；一旦放行，套利循环将抽干光能 None 枚 TMSR 库存并砸穿池价。"
   },
   {
    "id": "P2",
    "name": "owner 后门提币（金库/提现/光能）",
-   "score": 75,
+   "score": 35,
    "horizon": "随时（无时间锁）",
    "trigger": "Vault.withdraw / Light.withdrawToken / Withdraw.rescueToken 被调用",
-   "desc": "金库 1888630000.0 枚 + 提现 16204.506054 枚 + 光能 0.29402079953516036 USDT 可被各自 owner 一键转走；任何合约余额单块骤降即为触发。"
+   "desc": "金库 None 枚 + 提现 None 枚 + 光能 None USDT 可被各自 owner 一键转走；任何合约余额单块骤降即为触发。"
   },
   {
    "id": "P3",
@@ -25,7 +25,7 @@
    "score": 25,
    "horizon": "随时（LP 未锁）",
    "trigger": "initialRecipient LP 余额下降",
-   "desc": "其持有 0.0 LP（占比 —%）未锁定，卖出即抽干 65.81227744770105 USDT / 297.0942679562682 TMSR 深度。"
+   "desc": "其持有 None LP（占比 —%）未锁定，卖出即抽干 None USDT / None TMSR 深度。"
   },
   {
    "id": "P4",
@@ -33,7 +33,7 @@
    "score": 10,
    "horizon": "订单批量创建后",
    "trigger": "totalReservedTmsr 接近合约余额",
-   "desc": "买1兑2每单净缺口 1 份；当前未兑 None 枚 / 可用 10000.0 枚，先到先得，余额不足即拒付。"
+   "desc": "买1兑2每单净缺口 1 份；当前未兑 None 枚 / 可用 None 枚，先到先得，余额不足即拒付。"
   },
   {
    "id": "P5",
