@@ -1,34 +1,34 @@
 {
  "state": {
-  "ts": 1798754949,
-  "iso": "2027-01-01T06:09:09",
+  "ts": 1798756844,
+  "iso": "2027-01-01T06:40:44",
   "block": null,
   "token": {
-   "dailyBasePrice": null,
-   "totalSupply": null,
    "buyEnabled": null,
    "twapPrice": null,
-   "waitingFeeTmsr": null,
-   "baseSellTaxBps": null,
-   "buyTaxBps": null,
    "owner": null,
+   "totalSupply": null,
+   "baseSellTaxBps": null,
+   "dailyBasePrice": null,
+   "buyTaxBps": null,
+   "waitingFeeTmsr": null,
    "balVault": null,
    "balDead": null,
    "balInitRec": null
   },
   "light": {
-   "salePrice": null,
-   "purchaseUnit": null,
    "burnBps": null,
+   "salePrice": null,
    "salePaused": null,
    "totalOrders": null,
+   "purchaseUnit": null,
    "treasuryPaused": null,
    "balTmsr": null,
    "balUsdt": null
   },
   "turbo": {
-   "lockDuration": null,
    "lockBps": null,
+   "lockDuration": null,
    "totalReservedTmsr": null,
    "availableTmsr": null,
    "balTmsr": null
@@ -47,8 +47,8 @@
   }
  },
  "all": {
-  "ts": 1798754949,
-  "iso": "2027-01-01 06:09:09",
+  "ts": 1798756844,
+  "iso": "2027-01-01 06:40:44",
   "block": null,
   "addresses": {
    "0xD8D3cD314FdBB54435A6e7CCcca1adbbdf68674F": {
@@ -208,5 +208,5 @@
    "error": "<urlopen error [Errno 61] Connection refused>"
   }
  },
- "ts": 1798754969
+ "ts": 1798756865
 }
